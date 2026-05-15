@@ -31,14 +31,7 @@ THEMES = {
 
 GLITCH_CHARS = "!@#$%^&*<>?/\\|~`░▒▓"
 
-# 5-row block font (each char is 5 rows of strings)
-FONT = {
-    'A': ["▄▀█", "█▀█", "▀ ▀"],
-    'B': ["█▄▄", "█▄▄", "▀▀▀"],  # placeholder approach — use full 5-line below
-    ' ': ["   ", "   ", "   "],
-}
-
-# Full 5-line block font
+# 5-line block font
 LETTERS = {
     'A': ["  ▄  ", " █ █ ", "█████", "█   █", "█   █"],
     'B': ["████ ", "█   █", "████ ", "█   █", "████ "],
